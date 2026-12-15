@@ -34,7 +34,7 @@ public class CakeBaker {
         }else if(syrupFlavour.equalsIgnoreCase("Strawberry")){
             syrup =syrups.get("strawberrySyrup");
         }else{
-            throw  new NoSuchElementException("Syrup flavour not available");
+            throw  new NoSuchElementException("Syrup flavour not availablee");
         }
 
 
